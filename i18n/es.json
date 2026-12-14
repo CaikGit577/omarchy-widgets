@@ -4964,6 +4964,14 @@
         "description": "Calendar, Gmail, Claude Code and OpenCode sessions, phone gauges and a terminal on a glowing wrist-computer CRT with tabs."
       }
     },
+    "caikgit577/latin-ascii-wallpaper": {
+          "description": "Cara ASCII en español para la comunidad latina: giro 3D, lluvia Matrix, enjambre, cinco paletas, reloj, noticias y galería de fotos editable. Cambia imágenes y RSS con tu agente.",
+          "name": "fondo ASCII latino",
+          "source": {
+                "description": "Spanish ASCII face for the Latin community: 3D spin, Matrix rain, swarm, five palettes, clock, news and an editable photo gallery. Remix images and RSS with your agent.",
+                "name": "latin ascii wallpaper"
+          }
+    },
     "codercat346/hex-nest": {
       "name": "hex nest",
       "description": "Un panel de mando que sigue el tema, sobre un nido hexagonal estilo Dragon: arrastra para abrir, cambia de modo para hacer zoom y desplazarte. Basado en Hex Command de druspect.",
